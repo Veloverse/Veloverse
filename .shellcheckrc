@@ -1,0 +1,5 @@
+# Scripts source their neighbours via "$(dirname "${BASH_SOURCE[0]}")/x.sh".
+# SCRIPTDIR lets shellcheck follow that (it drops the dirname and looks in the
+# script's own directory), where it would otherwise stop with SC1091.
+source-path=SCRIPTDIR
+external-sources=true

@@ -1,0 +1,7 @@
+*.tmp
+__pycache__/
+.ruff_cache/
+
+# Local planning artifacts
+plans/
+.claude/settings.local.json
